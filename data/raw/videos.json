@@ -65066,11 +65066,11 @@
  },
  "3K2KARYO5-Y": {
   "channelId": "UCKwQa5DB_VR98ac_r-Wyl-g",
-  "title": "מרכז דף יומי -  ערכין דף יא. - ר' אלי סטפנסקי שליט\"א (לא ערוך)",
+  "title": "Daf Yomi Arachin Daf 11 by R’ Eli Stefansky (unedited)",
   "description": "",
   "publishedAt": "2026-11-27T12:53:55Z",
-  "duration": "P0D",
-  "liveBroadcastContent": "upcoming",
+  "duration": "PT1H23M4S",
+  "liveBroadcastContent": "none",
   "privacyStatus": "public",
   "embeddable": true,
   "defaultAudioLanguage": "zxx"
@@ -65107,5 +65107,38 @@
   "privacyStatus": "public",
   "embeddable": true,
   "defaultAudioLanguage": "iw"
+ },
+ "OiSgtevoBDo": {
+  "channelId": "UCKwQa5DB_VR98ac_r-Wyl-g",
+  "title": "חזרה - ערכין דף י | \"רק הדף\" עם ר' אלי סטפנסקי",
+  "description": "השיעור מתקיים\r\nבימים א' עד ה' בשעה 9 בערב\r\nשישי ומוצ\"ש משתנה לפי זמן כניסת ויציאת שבת\r\nבמרכז דף היומי,\r\nרחוב נחל נועם 9, בית שמש\r\n\r\nארה״ב: 605-562-0066\r\nישראל: 055-DAF-YOMI (055-323-9664)\r\nבריטנה: 03-333-661-463\r\nבלגיה: 0480-201-272\r\n\r\nשליחת מייל לר' אלי:\r\nRebeli@mdydaf.com\r\n\r\nלהקדשת שיעור:\r\nhttp://donate.mdydaf.com\r\n\r\nקישור לזום בזמן השיעור:\r\nhttps://Zoom.8MinDaf.com\r\n\r\nקישור לקבוצת וואטסאפ:\r\nhttps://Hebrew.MDYdaf.com\r\n\r\nקישור לקבוצת סטטוסים בעברית:\r\nhttps://HebrewStatus.MDYdaf.com\r\n\r\n00:00 - ערב טוב רבוייתי\r\n00:14 - דף ט’ עמוד ב\r\n08:06 - דף י’ עמוד א\r\n25:20 - דף י’ עמוד ב\r\n32:03 - רבוייתי שיהיה לכם ערב טוב ונעים",
+  "publishedAt": "2026-11-28T22:32:46Z",
+  "duration": "PT32M17S",
+  "liveBroadcastContent": "none",
+  "privacyStatus": "public",
+  "embeddable": true,
+  "defaultAudioLanguage": "iw"
+ },
+ "TVN8W6559Sg": {
+  "channelId": "UCKwQa5DB_VR98ac_r-Wyl-g",
+  "title": "The 60/40 Ratio of Davening!",
+  "description": "Support the Shiur: MDYsponsor.com\n\nWhere to Watch & Listen Find us on your favorite platform:\nhttps://mdydaf.com/learn#platforms\n\n#DafYomi #EliStefansky #Arachin #MDY",
+  "publishedAt": "2026-11-28T20:53:38Z",
+  "duration": "PT54S",
+  "liveBroadcastContent": "none",
+  "privacyStatus": "public",
+  "embeddable": true,
+  "defaultAudioLanguage": "zxx"
+ },
+ "ugJu_QRAhss": {
+  "channelId": "UCKwQa5DB_VR98ac_r-Wyl-g",
+  "title": "מרכז דף יומי -  ערכין דף יב. - ר' אלי סטפנסקי שליט\"א (לא ערוך)",
+  "description": "",
+  "publishedAt": "2026-11-28T20:51:13Z",
+  "duration": "PT1H14M33S",
+  "liveBroadcastContent": "none",
+  "privacyStatus": "public",
+  "embeddable": true,
+  "defaultAudioLanguage": "zxx"
  }
 }
