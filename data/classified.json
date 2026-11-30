@@ -105897,16 +105897,6 @@
   "kind": "extra",
   "category": "chizuk"
  },
- "ugJu_QRAhss": {
-  "id": "ugJu_QRAhss",
-  "title": "מרכז דף יומי -  ערכין דף יב. - ר' אלי סטפנסקי שליט\"א (לא ערוך)",
-  "date": "2026-11-28T20:51:13Z",
-  "min": 75,
-  "playlists": [],
-  "flags": [],
-  "kind": "hidden",
-  "reason": "not public on YouTube: unlisted"
- },
  "l4OAnWoTj88": {
   "id": "l4OAnWoTj88",
   "title": "CHAZARAH - Arachin Daf 11 | \"Nothing but the Daf\" with R' Eli Stefansky",
@@ -106023,22 +106013,13 @@
  },
  "ivliDbl_-LE": {
   "id": "ivliDbl_-LE",
-  "title": "מרכז דף יומי -  ערכין דף יג. - ר' אלי סטפנסקי שליט\"א (לא ערוך)",
+  "title": "Daf Yomi Arachin Daf 13 by R’ Eli Stefansky (unedited)",
   "date": "2026-11-29T20:22:39Z",
-  "min": 0,
+  "min": 64,
   "playlists": [],
-  "flags": [
-   "unedited"
-  ],
-  "kind": "daf",
-  "track": "he-full",
-  "mas": "Arachin",
-  "dafs": [
-   13
-  ],
-  "cycle": 14,
-  "dateDiff": 0,
-  "speaker": "Eli Stefansky"
+  "flags": [],
+  "kind": "hidden",
+  "reason": "not public on YouTube: unlisted"
  },
  "WEoxoCQci2Y": {
   "id": "WEoxoCQci2Y",
@@ -106046,18 +106027,9 @@
   "date": "2026-11-29T20:17:06Z",
   "min": 78,
   "playlists": [],
-  "flags": [
-   "unedited"
-  ],
-  "kind": "daf",
-  "track": "he-full",
-  "mas": "Arachin",
-  "dafs": [
-   13
-  ],
-  "cycle": 14,
-  "dateDiff": 0,
-  "speaker": "Eli Stefansky"
+  "flags": [],
+  "kind": "hidden",
+  "reason": "not public on YouTube: unlisted"
  },
  "HQkGIYz1BDE": {
   "id": "HQkGIYz1BDE",
@@ -106095,6 +106067,92 @@
   ],
   "cycle": 14,
   "dateDiff": 1,
+  "speaker": "Eli Stefansky"
+ },
+ "f22o0i2xN1c": {
+  "id": "f22o0i2xN1c",
+  "title": "Conquering, Is Half the Battle! ⚔️🛡️",
+  "date": "2026-11-30T16:14:36Z",
+  "min": 1,
+  "playlists": [],
+  "flags": [],
+  "kind": "extra",
+  "category": "chizuk"
+ },
+ "5o4YK4rMjFg": {
+  "id": "5o4YK4rMjFg",
+  "title": "CHAZARAH - Arachin Daf 13 | \"Nothing but the Daf\" with R' Eli Stefansky",
+  "date": "2026-11-30T12:11:26Z",
+  "min": 28,
+  "playlists": [
+   "CHAZARAH - Arachin | \"Nothing but the Daf\" with R' Eli Stefansky"
+  ],
+  "flags": [],
+  "kind": "daf",
+  "track": "en-only",
+  "mas": "Arachin",
+  "dafs": [
+   13
+  ],
+  "cycle": 14,
+  "dateDiff": 1,
+  "speaker": "Eli Stefansky"
+ },
+ "GBG8yFjndA4": {
+  "id": "GBG8yFjndA4",
+  "title": "חזרה - ערכין דף יג | \"רק הדף\" עם ר' אלי סטפנסקי",
+  "date": "2026-11-30T11:56:20Z",
+  "min": 28,
+  "playlists": [
+   "חזרה מסכת ערכין | \"רק הדף\" עם ר' אלי סטפנסקי"
+  ],
+  "flags": [],
+  "kind": "daf",
+  "track": "he-only",
+  "mas": "Arachin",
+  "dafs": [
+   13
+  ],
+  "cycle": 14,
+  "dateDiff": 0,
+  "speaker": "Eli Stefansky"
+ },
+ "gZtKBZbcw_A": {
+  "id": "gZtKBZbcw_A",
+  "title": "Daf Yomi Arachin Daf 13 by R' Eli Stefansky",
+  "date": "2026-11-30T11:08:24Z",
+  "min": 59,
+  "playlists": [
+   "Daf Yomi Arachin by R’ Eli Stefansky"
+  ],
+  "flags": [],
+  "kind": "daf",
+  "track": "en-full",
+  "mas": "Arachin",
+  "dafs": [
+   13
+  ],
+  "cycle": 14,
+  "dateDiff": 0,
+  "speaker": "Eli Stefansky"
+ },
+ "X1hWVCuzcxQ": {
+  "id": "X1hWVCuzcxQ",
+  "title": "מרכז דף יומי - ערכין דף יג. - ר' אלי סטפנסקי שליט\"א",
+  "date": "2026-11-30T05:17:14Z",
+  "min": 57,
+  "playlists": [
+   "מרכז דף יומי - מסכת ערכין - ע\"י ר' אלי סטפנסקי שליט\"א"
+  ],
+  "flags": [],
+  "kind": "daf",
+  "track": "he-full",
+  "mas": "Arachin",
+  "dafs": [
+   13
+  ],
+  "cycle": 14,
+  "dateDiff": 0,
   "speaker": "Eli Stefansky"
  }
 }
