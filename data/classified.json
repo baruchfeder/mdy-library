@@ -106154,5 +106154,53 @@
   "cycle": 14,
   "dateDiff": 0,
   "speaker": "Eli Stefansky"
+ },
+ "53Q-hjQZ0j4": {
+  "id": "53Q-hjQZ0j4",
+  "title": "Daf Yomi Arachin Daf 14 by R’ Eli Stefansky (unedited)",
+  "date": "2026-11-30T20:27:34Z",
+  "min": 65,
+  "playlists": [],
+  "flags": [
+   "unedited"
+  ],
+  "kind": "daf",
+  "track": "en-full",
+  "mas": "Arachin",
+  "dafs": [
+   14
+  ],
+  "cycle": 14,
+  "dateDiff": 0,
+  "speaker": "Eli Stefansky"
+ },
+ "C4LEECaqSWU": {
+  "id": "C4LEECaqSWU",
+  "title": "כבשת? עכשיו העבודה מתחילה! ⚔️🛡️",
+  "date": "2026-11-30T20:57:15Z",
+  "min": 1,
+  "playlists": [],
+  "flags": [],
+  "kind": "extra",
+  "category": "chizuk"
+ },
+ "tr7KfjHl1Wg": {
+  "id": "tr7KfjHl1Wg",
+  "title": "מרכז דף יומי -  ערכין דף יד. - ר' אלי סטפנסקי שליט\"א (לא ערוך)",
+  "date": "2026-11-30T20:24:33Z",
+  "min": 82,
+  "playlists": [],
+  "flags": [
+   "unedited"
+  ],
+  "kind": "daf",
+  "track": "he-full",
+  "mas": "Arachin",
+  "dafs": [
+   14
+  ],
+  "cycle": 14,
+  "dateDiff": 0,
+  "speaker": "Eli Stefansky"
  }
 }

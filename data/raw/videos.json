@@ -65146,7 +65146,7 @@
   "title": "Daf Yomi Arachin Daf 13 by R’ Eli Stefansky (unedited)",
   "description": "",
   "publishedAt": "2026-11-29T20:22:39Z",
-  "duration": "PT1H3M53S",
+  "duration": "PT1H3M49S",
   "liveBroadcastContent": "none",
   "privacyStatus": "unlisted",
   "embeddable": true,
@@ -65239,5 +65239,38 @@
   "privacyStatus": "public",
   "embeddable": true,
   "defaultAudioLanguage": "iw"
+ },
+ "53Q-hjQZ0j4": {
+  "channelId": "UCKwQa5DB_VR98ac_r-Wyl-g",
+  "title": "Daf Yomi Arachin Daf 14 by R’ Eli Stefansky (unedited)",
+  "description": "",
+  "publishedAt": "2026-11-30T20:27:34Z",
+  "duration": "PT1H4M33S",
+  "liveBroadcastContent": "none",
+  "privacyStatus": "public",
+  "embeddable": true,
+  "defaultAudioLanguage": "zxx"
+ },
+ "C4LEECaqSWU": {
+  "channelId": "UCKwQa5DB_VR98ac_r-Wyl-g",
+  "title": "כבשת? עכשיו העבודה מתחילה! ⚔️🛡️",
+  "description": "Support the Shiur: MDYsponsor.com\n\nWhere to Watch & Listen Find us on your favorite platform:\nhttps://mdydaf.com/learn#platforms\n\n#DafYomi #EliStefansky #Arachin #MDY",
+  "publishedAt": "2026-11-30T20:57:15Z",
+  "duration": "PT51S",
+  "liveBroadcastContent": "none",
+  "privacyStatus": "public",
+  "embeddable": true,
+  "defaultAudioLanguage": "zxx"
+ },
+ "tr7KfjHl1Wg": {
+  "channelId": "UCKwQa5DB_VR98ac_r-Wyl-g",
+  "title": "מרכז דף יומי -  ערכין דף יד. - ר' אלי סטפנסקי שליט\"א (לא ערוך)",
+  "description": "",
+  "publishedAt": "2026-11-30T20:24:33Z",
+  "duration": "PT1H21M50S",
+  "liveBroadcastContent": "none",
+  "privacyStatus": "public",
+  "embeddable": true,
+  "defaultAudioLanguage": "zxx"
  }
 }
