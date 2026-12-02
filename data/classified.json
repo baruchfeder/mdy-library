@@ -106165,53 +106165,25 @@
   "kind": "extra",
   "category": "chizuk"
  },
- "tr7KfjHl1Wg": {
-  "id": "tr7KfjHl1Wg",
-  "title": "מרכז דף יומי -  ערכין דף יד. - ר' אלי סטפנסקי שליט\"א (לא ערוך)",
-  "date": "2026-11-30T20:24:33Z",
-  "min": 82,
-  "playlists": [],
-  "flags": [],
-  "kind": "hidden",
-  "reason": "not public on YouTube: unlisted"
- },
  "L6RrF96GpjE": {
   "id": "L6RrF96GpjE",
   "title": "מרכז דף יומי -  ערכין דף טו. - ר' אלי סטפנסקי שליט\"א (לא ערוך)",
   "date": "2026-12-01T20:32:04Z",
   "min": 88,
   "playlists": [],
-  "flags": [
-   "unedited"
-  ],
-  "kind": "daf",
-  "track": "he-full",
-  "mas": "Arachin",
-  "dafs": [
-   15
-  ],
-  "cycle": 14,
-  "dateDiff": 0,
-  "speaker": "Eli Stefansky"
+  "flags": [],
+  "kind": "hidden",
+  "reason": "not public on YouTube: unlisted"
  },
  "KEHpoHPvY-4": {
   "id": "KEHpoHPvY-4",
-  "title": "מרכז דף יומי -  ערכין דף טו. - ר' אלי סטפנסקי שליט\"א (לא ערוך)",
+  "title": "Daf Yomi Arachin Daf 15 by R’ Eli Stefansky (unedited)",
   "date": "2026-12-01T20:27:45Z",
-  "min": 0,
+  "min": 69,
   "playlists": [],
-  "flags": [
-   "unedited"
-  ],
-  "kind": "daf",
-  "track": "he-full",
-  "mas": "Arachin",
-  "dafs": [
-   15
-  ],
-  "cycle": 14,
-  "dateDiff": 0,
-  "speaker": "Eli Stefansky"
+  "flags": [],
+  "kind": "hidden",
+  "reason": "not public on YouTube: unlisted"
  },
  "gElgquTcX6M": {
   "id": "gElgquTcX6M",
@@ -106284,6 +106256,82 @@
   "mas": "Arachin",
   "dafs": [
    14
+  ],
+  "cycle": 14,
+  "dateDiff": 0,
+  "speaker": "Eli Stefansky"
+ },
+ "9lpb5cpenAc": {
+  "id": "9lpb5cpenAc",
+  "title": "חזרה - ערכין דף טו | \"רק הדף\" עם ר' אלי סטפנסקי",
+  "date": "2026-12-02T12:21:30Z",
+  "min": 35,
+  "playlists": [
+   "חזרה מסכת ערכין | \"רק הדף\" עם ר' אלי סטפנסקי"
+  ],
+  "flags": [],
+  "kind": "daf",
+  "track": "he-only",
+  "mas": "Arachin",
+  "dafs": [
+   15
+  ],
+  "cycle": 14,
+  "dateDiff": 1,
+  "speaker": "Eli Stefansky"
+ },
+ "meXvotZuZkY": {
+  "id": "meXvotZuZkY",
+  "title": "Daf Yomi Arachin Daf 15 by R' Eli Stefansky",
+  "date": "2026-12-02T10:55:27Z",
+  "min": 67,
+  "playlists": [
+   "Daf Yomi Arachin by R’ Eli Stefansky"
+  ],
+  "flags": [],
+  "kind": "daf",
+  "track": "en-full",
+  "mas": "Arachin",
+  "dafs": [
+   15
+  ],
+  "cycle": 14,
+  "dateDiff": 0,
+  "speaker": "Eli Stefansky"
+ },
+ "asvpGoUAje8": {
+  "id": "asvpGoUAje8",
+  "title": "Daf Yomi Arachin Daf 15 by R’ Eli Stefansky (unedited)",
+  "date": "2026-12-02T06:53:43Z",
+  "min": 0,
+  "playlists": [],
+  "flags": [
+   "unedited"
+  ],
+  "kind": "daf",
+  "track": "en-full",
+  "mas": "Arachin",
+  "dafs": [
+   15
+  ],
+  "cycle": 14,
+  "dateDiff": 0,
+  "speaker": "Eli Stefansky"
+ },
+ "oGbIe4iWJhk": {
+  "id": "oGbIe4iWJhk",
+  "title": "מרכז דף יומי - ערכין דף טו. - ר' אלי סטפנסקי שליט\"א",
+  "date": "2026-12-02T05:34:29Z",
+  "min": 72,
+  "playlists": [
+   "מרכז דף יומי - מסכת ערכין - ע\"י ר' אלי סטפנסקי שליט\"א"
+  ],
+  "flags": [],
+  "kind": "daf",
+  "track": "he-full",
+  "mas": "Arachin",
+  "dafs": [
+   15
   ],
   "cycle": 14,
   "dateDiff": 0,
