@@ -1,10 +1,10 @@
 # Classification report
 
-Generated 2026-12-02 14:14 UTC · 5942 videos
+Generated 2026-12-03 04:26 UTC · 5943 videos
 
 | | videos |
 |---|---|
-| Daf shiurim | 5223 |
+| Daf shiurim | 5224 |
 | Extras | 696 |
 | Unclassified | 9 |
 | Hidden (unlisted/private on YouTube — not shown) | 14 |
@@ -13,10 +13,10 @@ Generated 2026-12-02 14:14 UTC · 5942 videos
 
 | track | videos | cycle 13 (2012-2020) | cycle 14 (2020-) | dafim covered, cycle 14 | dafim covered, any cycle | first | last |
 |---|---|---|---|---|---|---|---|
-| he-full | 1074 | 0 | 1074 | 1074 / 2711 (39.6%) | 1074 / 2711 (39.6%) | 2023-12-17 | 2026-12-02 |
+| he-full | 1075 | 0 | 1075 | 1075 / 2711 (39.7%) | 1075 / 2711 (39.7%) | 2023-12-17 | 2026-12-02 |
 | he-only | 406 | 0 | 406 | 406 / 2711 (15.0%) | 406 / 2711 (15.0%) | 2025-10-23 | 2026-12-02 |
-| en-full | 3012 | 484 | 2528 | 2524 / 2711 (93.1%) | 2689 / 2711 (99.2%) | 2018-08-17 | 2026-12-02 |
-| en-only | 442 | 0 | 442 | 442 / 2711 (16.3%) | 442 / 2711 (16.3%) | 2025-09-17 | 2026-12-01 |
+| en-full | 3011 | 484 | 2527 | 2524 / 2711 (93.1%) | 2689 / 2711 (99.2%) | 2018-08-17 | 2026-12-02 |
+| en-only | 443 | 0 | 443 | 443 / 2711 (16.3%) | 443 / 2711 (16.3%) | 2025-09-17 | 2026-12-02 |
 | en-8 | 153 | 153 | 0 | 0 / 2711 (0.0%) | 152 / 2711 (5.6%) | 2019-01-23 | 2019-07-03 |
 | he-8 | 136 | 136 | 0 | 0 / 2711 (0.0%) | 136 / 2711 (5.0%) | 2019-01-30 | 2019-07-09 |
 
@@ -56,7 +56,7 @@ Generated 2026-12-02 14:14 UTC · 5942 videos
 | Menachos מנחות | 109 | **109** | **109** | **109** | **109** | · | · |
 | Chullin חולין | 141 | **141** | **141** | **141** | **141** | · | · |
 | Bechoros בכורות | 60 | **60** | **60** | **60** | **60** | · | · |
-| Arachin ערכין | 33 | 14 | 14 | 14 | 13 | · | · |
+| Arachin ערכין | 33 | 15 | 14 | 14 | 14 | · | · |
 | Temurah תמורה | 33 | · | · | · | · | · | · |
 | Kereisos כריתות | 27 | · | · | · | · | · | · |
 | Meilah מעילה | 21 | · | · | · | · | · | · |
@@ -67,18 +67,18 @@ Generated 2026-12-02 14:14 UTC · 5942 videos
 
 ## Missing dafim inside the stretch each track ran in cycle 14
 
-- **he-full** (1081 dafim in range): 7 missing — Bava Metzia 48, Bava Metzia 55, Bava Metzia 56, Bava Metzia 61, Bava Metzia 62, Bava Metzia 67, Bava Metzia 69
+- **he-full** (1082 dafim in range): 7 missing — Bava Metzia 48, Bava Metzia 55, Bava Metzia 56, Bava Metzia 61, Bava Metzia 62, Bava Metzia 67, Bava Metzia 69
 - **he-only** (406 dafim in range): none missing
 - **en-full** (2524 dafim in range): none missing
-- **en-only** (442 dafim in range): none missing
+- **en-only** (443 dafim in range): none missing
 
 ## Duplicates (more than one video for the same track + daf, same cycle)
 
-- en-full cycle 14: 3 dafim
+- en-full cycle 14: 2 dafim
 - en-full cycle 13: 10 dafim
 - en-8 cycle 13: 1 dafim
 
-<details><summary>All 14 duplicate groups</summary>
+<details><summary>All 13 duplicate groups</summary>
 
 - **en-full · 14 · Shabbos-129**
   - 2020-07-13 · 46 min · [Daf Yomi Shabbos Daf 129  by R’ Eli Stefansky](https://youtu.be/ZAjHMOw7rjU)
@@ -120,9 +120,6 @@ Generated 2026-12-02 14:14 UTC · 5942 videos
 - **en-full · 13 · Menachos-7**
   - 2018-08-17 · 24 min · [Daf Yomi menachos daf 7 part 1](https://youtu.be/5yDH8dguWBw) · _part_
   - 2018-08-17 · 19 min · [Daf Yomi menachos daf 7 part 2 by R' Eli Stefansky](https://youtu.be/IeL26AjTatU) · _part_
-- **en-full · 14 · Arachin-15**
-  - 2026-12-02 · 0 min · [Daf Yomi Arachin Daf 15 by R’ Eli Stefansky (unedited)](https://youtu.be/asvpGoUAje8) · _unedited_
-  - 2026-12-02 · 67 min · [Daf Yomi Arachin Daf 15 by R' Eli Stefansky](https://youtu.be/meXvotZuZkY)
 
 </details>
 
@@ -227,7 +224,7 @@ Generated 2026-12-02 14:14 UTC · 5942 videos
 - en-full · Menachos 8 · c13 · 2018-08-19 · [Daf Yomi menachos daf 8 part 1](https://youtu.be/V0oRxL2QeeI) · _part_
 - en-full · Menachos 7 · c13 · 2018-08-17 · [Daf Yomi menachos daf 7 part 2 by R' Eli Stefansky](https://youtu.be/IeL26AjTatU) · _part_
 - en-full · Menachos 7 · c13 · 2018-08-17 · [Daf Yomi menachos daf 7 part 1](https://youtu.be/5yDH8dguWBw) · _part_
-- en-full · Arachin 15 · c14 · 2026-12-02 · [Daf Yomi Arachin Daf 15 by R’ Eli Stefansky (unedited)](https://youtu.be/asvpGoUAje8) · _unedited_
+- he-full · Arachin 16 · c14 · 2026-12-02 · [מרכז דף יומי -  ערכין דף טז. - ר' אלי סטפנסקי שליט"א (לא ערוך)](https://youtu.be/asvpGoUAje8) · _unedited_
 
 </details>
 

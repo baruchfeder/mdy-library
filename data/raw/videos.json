@@ -65267,7 +65267,7 @@
   "title": "Daf Yomi Arachin Daf 15 by R’ Eli Stefansky (unedited)",
   "description": "",
   "publishedAt": "2026-12-01T20:27:45Z",
-  "duration": "PT1H9M26S",
+  "duration": "PT1H9M21S",
   "liveBroadcastContent": "none",
   "privacyStatus": "unlisted",
   "embeddable": true,
@@ -65341,11 +65341,11 @@
  },
  "asvpGoUAje8": {
   "channelId": "UCKwQa5DB_VR98ac_r-Wyl-g",
-  "title": "Daf Yomi Arachin Daf 15 by R’ Eli Stefansky (unedited)",
+  "title": "מרכז דף יומי -  ערכין דף טז. - ר' אלי סטפנסקי שליט\"א (לא ערוך)",
   "description": "",
-  "publishedAt": "2026-12-02T06:53:43Z",
-  "duration": "P0D",
-  "liveBroadcastContent": "upcoming",
+  "publishedAt": "2026-12-02T20:35:55Z",
+  "duration": "PT1H36M11S",
+  "liveBroadcastContent": "none",
   "privacyStatus": "public",
   "embeddable": true,
   "defaultAudioLanguage": "zxx"
@@ -65360,5 +65360,16 @@
   "privacyStatus": "public",
   "embeddable": true,
   "defaultAudioLanguage": "iw"
+ },
+ "d4AxNdeR9aA": {
+  "channelId": "UCKwQa5DB_VR98ac_r-Wyl-g",
+  "title": "CHAZARAH - Arachin Daf 15 | \"Nothing but the Daf\" with R' Eli Stefansky",
+  "description": "00:00 - Good Morning\r\n00:35 - 14B\r\n22:24 - 15A\r\n33:49 - 15B\r\n38:52 - Have A Wonderful Day\r\n--\r\nMDY presents: \"Nothing but the Daf\", R’ Eli Stefansky’s MDY (Mercaz Daf Yomi) Shiur in a concise format - all the clarity of the full daf Shiur, with Reb Eli's unique charts and visual aids, without any extras (emails, stories etc.)\r\n\r\nPerfect for Chazarah or anyone who wants a quick, focused Daf.",
+  "publishedAt": "2026-12-02T19:35:37Z",
+  "duration": "PT39M15S",
+  "liveBroadcastContent": "none",
+  "privacyStatus": "public",
+  "embeddable": true,
+  "defaultAudioLanguage": "en"
  }
 }
