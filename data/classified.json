@@ -106426,8 +106426,8 @@
  "3L91lTPkN8c": {
   "id": "3L91lTPkN8c",
   "title": "Daf Yomi Arachin Daf 17 by R’ Eli Stefansky (unedited)",
-  "date": "2026-12-03T20:35:21Z",
-  "min": 0,
+  "date": "2026-12-04T18:28:48Z",
+  "min": 75,
   "playlists": [],
   "flags": [
    "unedited"
@@ -106439,7 +106439,7 @@
    17
   ],
   "cycle": 14,
-  "dateDiff": 0,
+  "dateDiff": 1,
   "speaker": "Eli Stefansky"
  },
  "l63oUVM2M-g": {
@@ -106453,6 +106453,25 @@
   "flags": [],
   "kind": "daf",
   "track": "he-full",
+  "mas": "Arachin",
+  "dafs": [
+   17
+  ],
+  "cycle": 14,
+  "dateDiff": 0,
+  "speaker": "Eli Stefansky"
+ },
+ "Abl6DZitnHw": {
+  "id": "Abl6DZitnHw",
+  "title": "Daf Yomi Arachin Daf 17 by R' Eli Stefansky",
+  "date": "2026-12-04T11:26:22Z",
+  "min": 67,
+  "playlists": [
+   "Daf Yomi Arachin by R’ Eli Stefansky"
+  ],
+  "flags": [],
+  "kind": "daf",
+  "track": "en-full",
   "mas": "Arachin",
   "dafs": [
    17

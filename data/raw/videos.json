@@ -65420,9 +65420,9 @@
   "channelId": "UCKwQa5DB_VR98ac_r-Wyl-g",
   "title": "Daf Yomi Arachin Daf 17 by R’ Eli Stefansky (unedited)",
   "description": "",
-  "publishedAt": "2026-12-03T20:35:21Z",
-  "duration": "P0D",
-  "liveBroadcastContent": "live",
+  "publishedAt": "2026-12-04T18:28:48Z",
+  "duration": "PT1H15M18S",
+  "liveBroadcastContent": "none",
   "privacyStatus": "public",
   "embeddable": true,
   "defaultAudioLanguage": "zxx"
@@ -65437,5 +65437,16 @@
   "privacyStatus": "public",
   "embeddable": true,
   "defaultAudioLanguage": "iw"
+ },
+ "Abl6DZitnHw": {
+  "channelId": "UCKwQa5DB_VR98ac_r-Wyl-g",
+  "title": "Daf Yomi Arachin Daf 17 by R' Eli Stefansky",
+  "description": "Thanks for learning with us!\r\n\r\n00:00 - Good Morning\r\n07:52 - MDYsponsor.com\r\n10:50 - Questions/Intro\r\n12:02 - 16B\r\n41:48 - 17A\r\n1:01:22 - 17B\r\n1:06:41 - Have A Wonderful Shabbos\r\n\r\nSupport the Shiur: MDYsponsor.com\r\n\r\nWhere to Watch & Listen Find us on your favorite platform:\r\nhttps://mdydaf.com/learn#platforms\r\n\r\n\r\nUS: 605-562-0066\r\nIsrael: 055-DAF-YOMI (055-323-9664)\r\nUK: 03-333-661-463\r\nBelgium: 0480-201-272\r\n\r\n#DafYomi #EliStefansky #Arachin #MDY",
+  "publishedAt": "2026-12-04T11:26:22Z",
+  "duration": "PT1H7M10S",
+  "liveBroadcastContent": "none",
+  "privacyStatus": "public",
+  "embeddable": true,
+  "defaultAudioLanguage": "en"
  }
 }

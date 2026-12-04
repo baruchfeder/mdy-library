@@ -1,10 +1,10 @@
 # Classification report
 
-Generated 2026-12-04 05:38 UTC · 5949 videos
+Generated 2026-12-04 23:36 UTC · 5950 videos
 
 | | videos |
 |---|---|
-| Daf shiurim | 5229 |
+| Daf shiurim | 5230 |
 | Extras | 697 |
 | Unclassified | 9 |
 | Hidden (unlisted/private on YouTube — not shown) | 14 |
@@ -15,7 +15,7 @@ Generated 2026-12-04 05:38 UTC · 5949 videos
 |---|---|---|---|---|---|---|---|
 | he-full | 1076 | 0 | 1076 | 1076 / 2711 (39.7%) | 1076 / 2711 (39.7%) | 2023-12-17 | 2026-12-04 |
 | he-only | 407 | 0 | 407 | 407 / 2711 (15.0%) | 407 / 2711 (15.0%) | 2025-10-23 | 2026-12-03 |
-| en-full | 3013 | 484 | 2529 | 2526 / 2711 (93.2%) | 2689 / 2711 (99.2%) | 2018-08-17 | 2026-12-03 |
+| en-full | 3014 | 484 | 2530 | 2526 / 2711 (93.2%) | 2689 / 2711 (99.2%) | 2018-08-17 | 2026-12-04 |
 | en-only | 444 | 0 | 444 | 444 / 2711 (16.4%) | 444 / 2711 (16.4%) | 2025-09-17 | 2026-12-03 |
 | en-8 | 153 | 153 | 0 | 0 / 2711 (0.0%) | 152 / 2711 (5.6%) | 2019-01-23 | 2019-07-03 |
 | he-8 | 136 | 136 | 0 | 0 / 2711 (0.0%) | 136 / 2711 (5.0%) | 2019-01-30 | 2019-07-09 |
@@ -74,11 +74,11 @@ Generated 2026-12-04 05:38 UTC · 5949 videos
 
 ## Duplicates (more than one video for the same track + daf, same cycle)
 
-- en-full cycle 14: 2 dafim
+- en-full cycle 14: 3 dafim
 - en-full cycle 13: 10 dafim
 - en-8 cycle 13: 1 dafim
 
-<details><summary>All 13 duplicate groups</summary>
+<details><summary>All 14 duplicate groups</summary>
 
 - **en-full · 14 · Shabbos-129**
   - 2020-07-13 · 46 min · [Daf Yomi Shabbos Daf 129  by R’ Eli Stefansky](https://youtu.be/ZAjHMOw7rjU)
@@ -120,6 +120,9 @@ Generated 2026-12-04 05:38 UTC · 5949 videos
 - **en-full · 13 · Menachos-7**
   - 2018-08-17 · 24 min · [Daf Yomi menachos daf 7 part 1](https://youtu.be/5yDH8dguWBw) · _part_
   - 2018-08-17 · 19 min · [Daf Yomi menachos daf 7 part 2 by R' Eli Stefansky](https://youtu.be/IeL26AjTatU) · _part_
+- **en-full · 14 · Arachin-17**
+  - 2026-12-04 · 67 min · [Daf Yomi Arachin Daf 17 by R' Eli Stefansky](https://youtu.be/Abl6DZitnHw)
+  - 2026-12-04 · 75 min · [Daf Yomi Arachin Daf 17 by R’ Eli Stefansky (unedited)](https://youtu.be/3L91lTPkN8c) · _unedited_
 
 </details>
 
@@ -224,7 +227,7 @@ Generated 2026-12-04 05:38 UTC · 5949 videos
 - en-full · Menachos 8 · c13 · 2018-08-19 · [Daf Yomi menachos daf 8 part 1](https://youtu.be/V0oRxL2QeeI) · _part_
 - en-full · Menachos 7 · c13 · 2018-08-17 · [Daf Yomi menachos daf 7 part 2 by R' Eli Stefansky](https://youtu.be/IeL26AjTatU) · _part_
 - en-full · Menachos 7 · c13 · 2018-08-17 · [Daf Yomi menachos daf 7 part 1](https://youtu.be/5yDH8dguWBw) · _part_
-- en-full · Arachin 17 · c14 · 2026-12-03 · [Daf Yomi Arachin Daf 17 by R’ Eli Stefansky (unedited)](https://youtu.be/3L91lTPkN8c) · _unedited_
+- en-full · Arachin 17 · c14 · 2026-12-04 · [Daf Yomi Arachin Daf 17 by R’ Eli Stefansky (unedited)](https://youtu.be/3L91lTPkN8c) · _unedited_
 
 </details>
 
