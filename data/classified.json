@@ -106661,5 +106661,62 @@
   "cycle": 14,
   "dateDiff": 1,
   "speaker": "Eli Stefansky"
+ },
+ "_MstRouAgMw": {
+  "id": "_MstRouAgMw",
+  "title": "מרכז דף יומי -  ערכין דף כ. - ר' אלי סטפנסקי שליט\"א (לא ערוך)",
+  "date": "2026-12-06T20:33:45Z",
+  "min": 0,
+  "playlists": [],
+  "flags": [
+   "unedited"
+  ],
+  "kind": "daf",
+  "track": "he-full",
+  "mas": "Arachin",
+  "dafs": [
+   20
+  ],
+  "cycle": 14,
+  "dateDiff": 0,
+  "speaker": "Eli Stefansky"
+ },
+ "EXT2wby59IU": {
+  "id": "EXT2wby59IU",
+  "title": "מרכז דף יומי -  ערכין דף כ. - ר' אלי סטפנסקי שליט\"א (לא ערוך)",
+  "date": "2026-12-06T20:30:46Z",
+  "min": 86,
+  "playlists": [],
+  "flags": [
+   "unedited"
+  ],
+  "kind": "daf",
+  "track": "he-full",
+  "mas": "Arachin",
+  "dafs": [
+   20
+  ],
+  "cycle": 14,
+  "dateDiff": 0,
+  "speaker": "Eli Stefansky"
+ },
+ "QMl8-QChOs8": {
+  "id": "QMl8-QChOs8",
+  "title": "CHAZARAH - Arachin Daf 19 | \"Nothing but the Daf\" with R' Eli Stefansky",
+  "date": "2026-12-06T14:09:59Z",
+  "min": 36,
+  "playlists": [
+   "CHAZARAH - Arachin | \"Nothing but the Daf\" with R' Eli Stefansky"
+  ],
+  "flags": [],
+  "kind": "daf",
+  "track": "en-only",
+  "mas": "Arachin",
+  "dafs": [
+   19
+  ],
+  "cycle": 14,
+  "dateDiff": 1,
+  "speaker": "Eli Stefansky"
  }
 }
