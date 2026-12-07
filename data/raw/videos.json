@@ -62642,7 +62642,7 @@
   "liveBroadcastContent": "none",
   "privacyStatus": "public",
   "embeddable": true,
-  "defaultAudioLanguage": "en"
+  "defaultAudioLanguage": null
  },
  "NtSlNq0LCHk": {
   "channelId": "UCKwQa5DB_VR98ac_r-Wyl-g",
@@ -65141,17 +65141,6 @@
   "embeddable": true,
   "defaultAudioLanguage": "iw"
  },
- "ivliDbl_-LE": {
-  "channelId": "UCKwQa5DB_VR98ac_r-Wyl-g",
-  "title": "Daf Yomi Arachin Daf 13 by R’ Eli Stefansky (unedited)",
-  "description": "",
-  "publishedAt": "2026-11-29T20:22:39Z",
-  "duration": "PT1H3M49S",
-  "liveBroadcastContent": "none",
-  "privacyStatus": "unlisted",
-  "embeddable": true,
-  "defaultAudioLanguage": "zxx"
- },
  "HQkGIYz1BDE": {
   "channelId": "UCKwQa5DB_VR98ac_r-Wyl-g",
   "title": "CHAZARAH - Arachin Daf 12 | \"Nothing but the Daf\" with R' Eli Stefansky",
@@ -65228,17 +65217,6 @@
   "privacyStatus": "public",
   "embeddable": true,
   "defaultAudioLanguage": "iw"
- },
- "53Q-hjQZ0j4": {
-  "channelId": "UCKwQa5DB_VR98ac_r-Wyl-g",
-  "title": "Daf Yomi Arachin Daf 14 by R’ Eli Stefansky (unedited)",
-  "description": "",
-  "publishedAt": "2026-11-30T20:27:34Z",
-  "duration": "PT1H4M24S",
-  "liveBroadcastContent": "none",
-  "privacyStatus": "unlisted",
-  "embeddable": true,
-  "defaultAudioLanguage": "zxx"
  },
  "C4LEECaqSWU": {
   "channelId": "UCKwQa5DB_VR98ac_r-Wyl-g",
@@ -65394,17 +65372,6 @@
   "embeddable": true,
   "defaultAudioLanguage": "iw"
  },
- "3L91lTPkN8c": {
-  "channelId": "UCKwQa5DB_VR98ac_r-Wyl-g",
-  "title": "Daf Yomi Arachin Daf 17 by R’ Eli Stefansky (unedited)",
-  "description": "",
-  "publishedAt": "2026-12-04T18:28:48Z",
-  "duration": "PT1H15M18S",
-  "liveBroadcastContent": "none",
-  "privacyStatus": "unlisted",
-  "embeddable": true,
-  "defaultAudioLanguage": "zxx"
- },
  "l63oUVM2M-g": {
   "channelId": "UCKwQa5DB_VR98ac_r-Wyl-g",
   "title": "מרכז דף יומי - ערכין דף יז. - ר' אלי סטפנסקי שליט\"א",
@@ -65448,50 +65415,6 @@
   "privacyStatus": "public",
   "embeddable": true,
   "defaultAudioLanguage": "en"
- },
- "Dpa-y5Tk44A": {
-  "channelId": "UCKwQa5DB_VR98ac_r-Wyl-g",
-  "title": "Daf Yomi Arachin Daf 19 by R’ Eli Stefansky (unedited)",
-  "description": "",
-  "publishedAt": "2026-12-05T20:49:31Z",
-  "duration": "PT1H10M48S",
-  "liveBroadcastContent": "none",
-  "privacyStatus": "unlisted",
-  "embeddable": true,
-  "defaultAudioLanguage": "zxx"
- },
- "bzS1k9AlAr4": {
-  "channelId": "UCKwQa5DB_VR98ac_r-Wyl-g",
-  "title": "מרכז דף יומי -  ערכין דף יט. - ר' אלי סטפנסקי שליט\"א (לא ערוך)",
-  "description": "",
-  "publishedAt": "2026-12-05T20:42:36Z",
-  "duration": "PT1H19M10S",
-  "liveBroadcastContent": "none",
-  "privacyStatus": "unlisted",
-  "embeddable": true,
-  "defaultAudioLanguage": "zxx"
- },
- "eZcO0nb4K-4": {
-  "channelId": "UCKwQa5DB_VR98ac_r-Wyl-g",
-  "title": "Daf Yomi Arachin Daf 18 by R’ Eli Stefansky (unedited)",
-  "description": "",
-  "publishedAt": "2026-12-06T07:19:45Z",
-  "duration": "PT1H19M17S",
-  "liveBroadcastContent": "none",
-  "privacyStatus": "unlisted",
-  "embeddable": true,
-  "defaultAudioLanguage": "zxx"
- },
- "XawMZhgSvXw": {
-  "channelId": "UCKwQa5DB_VR98ac_r-Wyl-g",
-  "title": "מרכז דף יומי -  ערכין דף יח. - ר' אלי סטפנסקי שליט\"א (לא ערוך)",
-  "description": "",
-  "publishedAt": "2026-12-04T12:31:20Z",
-  "duration": "PT1H15M39S",
-  "liveBroadcastContent": "none",
-  "privacyStatus": "unlisted",
-  "embeddable": true,
-  "defaultAudioLanguage": "zxx"
  },
  "ATVNOoBemG8": {
   "channelId": "UCKwQa5DB_VR98ac_r-Wyl-g",
@@ -65572,12 +65495,12 @@
  },
  "_MstRouAgMw": {
   "channelId": "UCKwQa5DB_VR98ac_r-Wyl-g",
-  "title": "מרכז דף יומי -  ערכין דף כ. - ר' אלי סטפנסקי שליט\"א (לא ערוך)",
+  "title": "Daf Yomi Arachin Daf 20 by R’ Eli Stefansky (unedited)",
   "description": "",
   "publishedAt": "2026-12-06T20:33:45Z",
-  "duration": "P0D",
-  "liveBroadcastContent": "upcoming",
-  "privacyStatus": "public",
+  "duration": "PT1H8M28S",
+  "liveBroadcastContent": "none",
+  "privacyStatus": "unlisted",
   "embeddable": true,
   "defaultAudioLanguage": "zxx"
  },
@@ -65588,7 +65511,7 @@
   "publishedAt": "2026-12-06T20:30:46Z",
   "duration": "PT1H25M49S",
   "liveBroadcastContent": "none",
-  "privacyStatus": "public",
+  "privacyStatus": "unlisted",
   "embeddable": true,
   "defaultAudioLanguage": "zxx"
  },
@@ -65602,5 +65525,49 @@
   "privacyStatus": "public",
   "embeddable": true,
   "defaultAudioLanguage": "en"
+ },
+ "KQm08s32TEM": {
+  "channelId": "UCKwQa5DB_VR98ac_r-Wyl-g",
+  "title": "CHAZARAH - Arachin Daf 20 | \"Nothing but the Daf\" with R' Eli Stefansky",
+  "description": "00:00 - Good Morning\r\n00:13 - 19B\r\n10:00 - 20A\r\n31:11 - 20B\r\n36:02 - Have A Wonderful Day\r\n--\r\nMDY presents: \"Nothing but the Daf\", R’ Eli Stefansky’s MDY (Mercaz Daf Yomi) Shiur in a concise format - all the clarity of the full daf Shiur, with Reb Eli's unique charts and visual aids, without any extras (emails, stories etc.)\r\n\r\nPerfect for Chazarah or anyone who wants a quick, focused Daf.",
+  "publishedAt": "2026-12-07T13:10:32Z",
+  "duration": "PT36M23S",
+  "liveBroadcastContent": "none",
+  "privacyStatus": "public",
+  "embeddable": true,
+  "defaultAudioLanguage": "en"
+ },
+ "UhA5CV1Bfuw": {
+  "channelId": "UCKwQa5DB_VR98ac_r-Wyl-g",
+  "title": "חזרה - ערכין דף כ | \"רק הדף\" עם ר' אלי סטפנסקי",
+  "description": "השיעור מתקיים\r\nבימים א' עד ה' בשעה 9 בערב\r\nשישי ומוצ\"ש משתנה לפי זמן כניסת ויציאת שבת\r\nבמרכז דף היומי,\r\nרחוב נחל נועם 9, בית שמש\r\n\r\nארה״ב: 605-562-0066\r\nישראל: 055-DAF-YOMI (055-323-9664)\r\nבריטנה: 03-333-661-463\r\nבלגיה: 0480-201-272\r\n\r\nשליחת מייל לר' אלי:\r\nRebeli@mdydaf.com\r\n\r\nלהקדשת שיעור:\r\nhttp://donate.mdydaf.com\r\n\r\nקישור לזום בזמן השיעור:\r\nhttps://Zoom.8MinDaf.com\r\n\r\nקישור לקבוצת וואטסאפ:\r\nhttps://Hebrew.MDYdaf.com\r\n\r\nקישור לקבוצת סטטוסים בעברית:\r\nhttps://HebrewStatus.MDYdaf.com\r\n\r\n00:00 - ערב טוב רבוייתי\r\n00:23 - דף יט’ עמוד ב\r\n07:53 - דף כ’ עמוד א\r\n31:19 - דף כ’ עמוד ב\r\n37:45 - רבוייתי שיהיה לכם ערב טוב ונעים",
+  "publishedAt": "2026-12-07T12:25:58Z",
+  "duration": "PT37M54S",
+  "liveBroadcastContent": "none",
+  "privacyStatus": "public",
+  "embeddable": true,
+  "defaultAudioLanguage": "iw"
+ },
+ "ytrGDpHlxnY": {
+  "channelId": "UCKwQa5DB_VR98ac_r-Wyl-g",
+  "title": "Daf Yomi Arachin Daf 20 by R' Eli Stefansky",
+  "description": "Thanks for learning with us!\r\n00:00 - Good Morning\r\n01:28 - Emails\r\n07:23- MDYsponsor.com\r\n12:58 - Questions/Intro\r\n15:28 - 19B\r\n31:28 - 20A\r\n56:38 - 20B\r\n1:04:39 - Have A Wonderful Day\r\n--\r\n\r\nTake the Quiz: Kahoot.MDYdaf.com\r\n\r\nSupport the Shiur: MDYsponsor.com\r\n\r\nWhere to Watch & Listen Find us on your favorite platform:\r\nhttps://mdydaf.com/learn#platforms\r\n\r\n\r\nUS: 605-562-0066\r\nIsrael: 055-DAF-YOMI (055-323-9664)\r\nUK: 03-333-661-463\r\nBelgium: 0480-201-272\r\n\r\n#DafYomi #EliStefansky #Arachin #MDY",
+  "publishedAt": "2026-12-07T11:36:07Z",
+  "duration": "PT1H5M1S",
+  "liveBroadcastContent": "none",
+  "privacyStatus": "public",
+  "embeddable": true,
+  "defaultAudioLanguage": "en"
+ },
+ "oklQ5vld7Bw": {
+  "channelId": "UCKwQa5DB_VR98ac_r-Wyl-g",
+  "title": "מרכז דף יומי - ערכין דף כ. - ר' אלי סטפנסקי שליט\"א",
+  "description": "השיעור מתקיים\r\nבימים א' עד ה' בשעה 9 בערב\r\nשישי ומוצ\"ש משתנה לפי זמן כניסת ויציאת שבת\r\nבמרכז דף היומי,\r\nרחוב נחל נועם 9, בית שמש\r\n\r\nארה״ב: 605-562-0066\r\nישראל: 055-DAF-YOMI (055-323-9664)\r\nבריטנה: 03-333-661-463\r\nבלגיה: 0480-201-272\r\n\r\nשליחת מייל לר' אלי:\r\nRebeli@mdydaf.com\r\n\r\nלהקדשת שיעור:\r\nhttp://donate.mdydaf.com\r\n\r\nקישור לזום בזמן השיעור:\r\nhttps://Zoom.8MinDaf.com\r\n\r\nקישור לקבוצת וואטסאפ:\r\nhttps://Hebrew.MDYdaf.com\r\n\r\nקישור לקבוצת סטטוסים בעברית:\r\nhttps://HebrewStatus.MDYdaf.com\r\n\r\n00:00 - שירה\r\n00:18 - ערב טוב רבוייתי\r\n00:33 - פרנסים\r\n01:11 - דף יט’ עמוד ב\r\n19:46 - דף כ’ עמוד א\r\n57:03 - דף כ’ עמוד ב\r\n1:07:02 - רבוייתי שיהיה לכם ערב טוב ונעים\r\n\r\n#דף_היומי #זה_לא_הדף_זה_היומי #השיעור_של_ר_אלי#MDY #מרכז_דף_היומי",
+  "publishedAt": "2026-12-07T05:14:19Z",
+  "duration": "PT1H7M11S",
+  "liveBroadcastContent": "none",
+  "privacyStatus": "public",
+  "embeddable": true,
+  "defaultAudioLanguage": "iw"
  }
 }
