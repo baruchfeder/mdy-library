@@ -106706,5 +106706,43 @@
   "cycle": 14,
   "dateDiff": 0,
   "speaker": "Eli Stefansky"
+ },
+ "ETk1x0Sizz0": {
+  "id": "ETk1x0Sizz0",
+  "title": "Daf Yomi Arachin Daf 21 by R’ Eli Stefansky (unedited)",
+  "date": "2026-12-07T20:22:13Z",
+  "min": 0,
+  "playlists": [],
+  "flags": [
+   "unedited"
+  ],
+  "kind": "daf",
+  "track": "en-full",
+  "mas": "Arachin",
+  "dafs": [
+   21
+  ],
+  "cycle": 14,
+  "dateDiff": 0,
+  "speaker": "Eli Stefansky"
+ },
+ "04Q-m59PH8M": {
+  "id": "04Q-m59PH8M",
+  "title": "מרכז דף יומי -  ערכין דף כא. - ר' אלי סטפנסקי שליט\"א (לא ערוך)",
+  "date": "2026-12-07T20:19:34Z",
+  "min": 80,
+  "playlists": [],
+  "flags": [
+   "unedited"
+  ],
+  "kind": "daf",
+  "track": "he-full",
+  "mas": "Arachin",
+  "dafs": [
+   21
+  ],
+  "cycle": 14,
+  "dateDiff": 0,
+  "speaker": "Eli Stefansky"
  }
 }
