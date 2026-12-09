@@ -106811,5 +106811,24 @@
   "cycle": 14,
   "dateDiff": 0,
   "speaker": "Eli Stefansky"
+ },
+ "JRVAfQhqfBo": {
+  "id": "JRVAfQhqfBo",
+  "title": "מרכז דף יומי -  ערכין דף כב. - ר' אלי סטפנסקי שליט\"א (לא ערוך)",
+  "date": "2026-12-08T20:27:04Z",
+  "min": 75,
+  "playlists": [],
+  "flags": [
+   "unedited"
+  ],
+  "kind": "daf",
+  "track": "he-full",
+  "mas": "Arachin",
+  "dafs": [
+   22
+  ],
+  "cycle": 14,
+  "dateDiff": 0,
+  "speaker": "Eli Stefansky"
  }
 }

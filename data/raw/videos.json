@@ -65564,7 +65564,7 @@
   "title": "Daf Yomi Arachin Daf 21 by R’ Eli Stefansky (unedited)",
   "description": "",
   "publishedAt": "2026-12-07T20:22:13Z",
-  "duration": "PT1H11M52S",
+  "duration": "PT1H11M45S",
   "liveBroadcastContent": "none",
   "privacyStatus": "unlisted",
   "embeddable": true,
@@ -65635,5 +65635,16 @@
   "privacyStatus": "public",
   "embeddable": true,
   "defaultAudioLanguage": "iw"
+ },
+ "JRVAfQhqfBo": {
+  "channelId": "UCKwQa5DB_VR98ac_r-Wyl-g",
+  "title": "מרכז דף יומי -  ערכין דף כב. - ר' אלי סטפנסקי שליט\"א (לא ערוך)",
+  "description": "",
+  "publishedAt": "2026-12-08T20:27:04Z",
+  "duration": "PT1H15M24S",
+  "liveBroadcastContent": "none",
+  "privacyStatus": "public",
+  "embeddable": true,
+  "defaultAudioLanguage": "zxx"
  }
 }
