@@ -65603,17 +65603,6 @@
   "embeddable": true,
   "defaultAudioLanguage": "iw"
  },
- "JRVAfQhqfBo": {
-  "channelId": "UCKwQa5DB_VR98ac_r-Wyl-g",
-  "title": "Daf Yomi Arachin Daf 22 by R’ Eli Stefansky (unedited)",
-  "description": "",
-  "publishedAt": "2026-12-08T20:27:04Z",
-  "duration": "PT1H15M24S",
-  "liveBroadcastContent": "none",
-  "privacyStatus": "unlisted",
-  "embeddable": true,
-  "defaultAudioLanguage": "zxx"
- },
  "YaaXWBfSXh0": {
   "channelId": "UCKwQa5DB_VR98ac_r-Wyl-g",
   "title": "חזרה - ערכין דף כב | \"רק הדף\" עם ר' אלי סטפנסקי",
@@ -65646,5 +65635,38 @@
   "privacyStatus": "public",
   "embeddable": true,
   "defaultAudioLanguage": "iw"
+ },
+ "-ZAytkZXE2I": {
+  "channelId": "UCKwQa5DB_VR98ac_r-Wyl-g",
+  "title": "Daf Yomi Arachin Daf 23 by R’ Eli Stefansky (unedited)",
+  "description": "",
+  "publishedAt": "2026-12-09T20:23:16Z",
+  "duration": "P0D",
+  "liveBroadcastContent": "live",
+  "privacyStatus": "public",
+  "embeddable": true,
+  "defaultAudioLanguage": "zxx"
+ },
+ "eyBX797oKGo": {
+  "channelId": "UCKwQa5DB_VR98ac_r-Wyl-g",
+  "title": "מרכז דף יומי - ערכין דף כג. - ר' אלי סטפנסקי שליט\"א",
+  "description": "השיעור מתקיים\r\nבימים א' עד ה' בשעה 9 בערב\r\nשישי ומוצ\"ש משתנה לפי זמן כניסת ויציאת שבת\r\nבמרכז דף היומי,\r\nרחוב נחל נועם 9, בית שמש\r\n\r\nארה״ב: 605-562-0066\r\nישראל: 055-DAF-YOMI (055-323-9664)\r\nבריטנה: 03-333-661-463\r\nבלגיה: 0480-201-272\r\n\r\nשליחת מייל לר' אלי:\r\nRebeli@mdydaf.com\r\n\r\nלהקדשת שיעור:\r\nhttp://donate.mdydaf.com\r\n\r\nקישור לזום בזמן השיעור:\r\nhttps://Zoom.8MinDaf.com\r\n\r\nקישור לקבוצת וואטסאפ:\r\nhttps://Hebrew.MDYdaf.com\r\n\r\nקישור לקבוצת סטטוסים בעברית:\r\nhttps://HebrewStatus.MDYdaf.com\r\n\r\n00:00 - שירה\r\n00:21 - ערב טוב רבוייתי\r\n01:27 - דף כב’ עמוד ב\r\n06:43 - דף כג’ עמוד א\r\n12:06 - דף כג’ עמוד ב\r\n1:01:33 - רבוייתי שיהיה לכם ערב טוב ונעים\r\n\r\n#דף_היומי #זה_לא_הדף_זה_היומי #השיעור_של_ר_אלי#MDY #מרכז_דף_היומי",
+  "publishedAt": "2026-12-10T04:59:41Z",
+  "duration": "PT1H1M45S",
+  "liveBroadcastContent": "none",
+  "privacyStatus": "public",
+  "embeddable": true,
+  "defaultAudioLanguage": "iw"
+ },
+ "hAgM9IwqhYM": {
+  "channelId": "UCKwQa5DB_VR98ac_r-Wyl-g",
+  "title": "CHAZARAH - Arachin Daf 22 | \"Nothing but the Daf\" with R' Eli Stefansky",
+  "description": "00:00 - Good Morning\r\n01:05 - Intro/Mishna Amud B\r\n03:08 - 22A\r\n28:19 - 22B\r\n31:46 - Have A Wonderful Day\r\n--\r\nMDY presents: \"Nothing but the Daf\", R’ Eli Stefansky’s MDY (Mercaz Daf Yomi) Shiur in a concise format - all the clarity of the full daf Shiur, with Reb Eli's unique charts and visual aids, without any extras (emails, stories etc.)\r\n\r\nPerfect for Chazarah or anyone who wants a quick, focused Daf.",
+  "publishedAt": "2026-12-09T20:55:15Z",
+  "duration": "PT32M8S",
+  "liveBroadcastContent": "none",
+  "privacyStatus": "public",
+  "embeddable": true,
+  "defaultAudioLanguage": "en"
  }
 }
