@@ -106881,21 +106881,12 @@
  "v5INP1D0SoY": {
   "id": "v5INP1D0SoY",
   "title": "מרכז דף יומי -  ערכין דף כד. - ר' אלי סטפנסקי שליט\"א (לא ערוך)",
-  "date": "2026-12-10T18:19:28Z",
-  "min": 0,
+  "date": "2026-12-10T20:28:52Z",
+  "min": 89,
   "playlists": [],
-  "flags": [
-   "unedited"
-  ],
-  "kind": "daf",
-  "track": "he-full",
-  "mas": "Arachin",
-  "dafs": [
-   24
-  ],
-  "cycle": 14,
-  "dateDiff": 0,
-  "speaker": "Eli Stefansky"
+  "flags": [],
+  "kind": "hidden",
+  "reason": "not public on YouTube: unlisted"
  },
  "jOpCj_YM-Zc": {
   "id": "jOpCj_YM-Zc",
@@ -106918,6 +106909,82 @@
   "flags": [],
   "kind": "daf",
   "track": "en-full",
+  "mas": "Arachin",
+  "dafs": [
+   23
+  ],
+  "cycle": 14,
+  "dateDiff": 1,
+  "speaker": "Eli Stefansky"
+ },
+ "4WK0E05MFxg": {
+  "id": "4WK0E05MFxg",
+  "title": "מרכז דף יומי - ערכין דף כד. - ר' אלי סטפנסקי שליט\"א",
+  "date": "2026-12-11T06:27:51Z",
+  "min": 64,
+  "playlists": [
+   "מרכז דף יומי - מסכת ערכין - ע\"י ר' אלי סטפנסקי שליט\"א"
+  ],
+  "flags": [],
+  "kind": "daf",
+  "track": "he-full",
+  "mas": "Arachin",
+  "dafs": [
+   24
+  ],
+  "cycle": 14,
+  "dateDiff": 0,
+  "speaker": "Eli Stefansky"
+ },
+ "YMcXxLH2y2U": {
+  "id": "YMcXxLH2y2U",
+  "title": "Daf Yomi Arachin Daf 24 by R’ Eli Stefansky (unedited)",
+  "date": "2026-12-10T20:31:17Z",
+  "min": 66,
+  "playlists": [],
+  "flags": [
+   "unedited"
+  ],
+  "kind": "daf",
+  "track": "en-full",
+  "mas": "Arachin",
+  "dafs": [
+   24
+  ],
+  "cycle": 14,
+  "dateDiff": 0,
+  "speaker": "Eli Stefansky"
+ },
+ "YEfQ6ywaGCw": {
+  "id": "YEfQ6ywaGCw",
+  "title": "חזרה - ערכין דף כג | \"רק הדף\" עם ר' אלי סטפנסקי",
+  "date": "2026-12-11T00:28:45Z",
+  "min": 33,
+  "playlists": [
+   "חזרה מסכת ערכין | \"רק הדף\" עם ר' אלי סטפנסקי"
+  ],
+  "flags": [],
+  "kind": "daf",
+  "track": "he-only",
+  "mas": "Arachin",
+  "dafs": [
+   23
+  ],
+  "cycle": 14,
+  "dateDiff": 1,
+  "speaker": "Eli Stefansky"
+ },
+ "rhWi9sUHEWE": {
+  "id": "rhWi9sUHEWE",
+  "title": "CHAZARAH - Arachin Daf 23 | \"Nothing but the Daf\" with R' Eli Stefansky",
+  "date": "2026-12-10T22:20:02Z",
+  "min": 33,
+  "playlists": [
+   "CHAZARAH - Arachin | \"Nothing but the Daf\" with R' Eli Stefansky"
+  ],
+  "flags": [],
+  "kind": "daf",
+  "track": "en-only",
   "mas": "Arachin",
   "dafs": [
    23
