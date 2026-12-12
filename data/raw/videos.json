@@ -65748,11 +65748,11 @@
  },
  "R0Pc8TKpGf0": {
   "channelId": "UCKwQa5DB_VR98ac_r-Wyl-g",
-  "title": "מרכז דף יומי -  ערכין דף כה. - ר' אלי סטפנסקי שליט\"א (לא ערוך)",
+  "title": "Daf Yomi Arachin Daf 25 by R’ Eli Stefansky (unedited)",
   "description": "",
   "publishedAt": "2026-12-11T12:27:40Z",
-  "duration": "P0D",
-  "liveBroadcastContent": "upcoming",
+  "duration": "PT58M6S",
+  "liveBroadcastContent": "none",
   "privacyStatus": "public",
   "embeddable": true,
   "defaultAudioLanguage": "zxx"
@@ -65778,5 +65778,16 @@
   "privacyStatus": "public",
   "embeddable": true,
   "defaultAudioLanguage": "en"
+ },
+ "C0NRasji5Vo": {
+  "channelId": "UCKwQa5DB_VR98ac_r-Wyl-g",
+  "title": "מרכז דף יומי -  ערכין דף כו. - ר' אלי סטפנסקי שליט\"א (לא ערוך)",
+  "description": "",
+  "publishedAt": "2026-12-12T19:18:19Z",
+  "duration": "P0D",
+  "liveBroadcastContent": "live",
+  "privacyStatus": "public",
+  "embeddable": true,
+  "defaultAudioLanguage": "zxx"
  }
 }
