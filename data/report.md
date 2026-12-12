@@ -1,6 +1,6 @@
 # Classification report
 
-Generated 2026-12-11 21:31 UTC · 5980 videos
+Generated 2026-12-12 08:31 UTC · 5980 videos
 
 | | videos |
 |---|---|
@@ -13,7 +13,7 @@ Generated 2026-12-11 21:31 UTC · 5980 videos
 
 | track | videos | cycle 13 (2012-2020) | cycle 14 (2020-) | dafim covered, cycle 14 | dafim covered, any cycle | first | last |
 |---|---|---|---|---|---|---|---|
-| he-full | 1085 | 0 | 1085 | 1084 / 2711 (40.0%) | 1084 / 2711 (40.0%) | 2023-12-17 | 2026-12-11 |
+| he-full | 1085 | 0 | 1085 | 1084 / 2711 (40.0%) | 1084 / 2711 (40.0%) | 2023-12-17 | 2026-12-12 |
 | he-only | 414 | 0 | 414 | 414 / 2711 (15.3%) | 414 / 2711 (15.3%) | 2025-10-23 | 2026-12-11 |
 | en-full | 3020 | 484 | 2536 | 2533 / 2711 (93.4%) | 2690 / 2711 (99.2%) | 2018-08-17 | 2026-12-11 |
 | en-only | 451 | 0 | 451 | 451 / 2711 (16.6%) | 451 / 2711 (16.6%) | 2025-09-17 | 2026-12-10 |
@@ -122,8 +122,8 @@ Generated 2026-12-11 21:31 UTC · 5980 videos
   - 2018-08-17 · 24 min · [Daf Yomi menachos daf 7 part 1](https://youtu.be/5yDH8dguWBw) · _part_
   - 2018-08-17 · 19 min · [Daf Yomi menachos daf 7 part 2 by R' Eli Stefansky](https://youtu.be/IeL26AjTatU) · _part_
 - **he-full · 14 · Arachin-25**
-  - 2026-12-11 · 73 min · [מרכז דף יומי -  ערכין דף כה. - ר' אלי סטפנסקי שליט"א (לא ערוך)](https://youtu.be/JtcgP2ht83E) · _unedited_
   - 2026-12-11 · 0 min · [מרכז דף יומי -  ערכין דף כה. - ר' אלי סטפנסקי שליט"א (לא ערוך)](https://youtu.be/R0Pc8TKpGf0) · _unedited_
+  - 2026-12-12 · 73 min · [מרכז דף יומי -  ערכין דף כה. - ר' אלי סטפנסקי שליט"א (לא ערוך)](https://youtu.be/JtcgP2ht83E) · _unedited_
 
 </details>
 
@@ -229,7 +229,7 @@ Generated 2026-12-11 21:31 UTC · 5980 videos
 - en-full · Menachos 7 · c13 · 2018-08-17 · [Daf Yomi menachos daf 7 part 2 by R' Eli Stefansky](https://youtu.be/IeL26AjTatU) · _part_
 - en-full · Menachos 7 · c13 · 2018-08-17 · [Daf Yomi menachos daf 7 part 1](https://youtu.be/5yDH8dguWBw) · _part_
 - he-full · Arachin 25 · c14 · 2026-12-11 · [מרכז דף יומי -  ערכין דף כה. - ר' אלי סטפנסקי שליט"א (לא ערוך)](https://youtu.be/R0Pc8TKpGf0) · _unedited_
-- he-full · Arachin 25 · c14 · 2026-12-11 · [מרכז דף יומי -  ערכין דף כה. - ר' אלי סטפנסקי שליט"א (לא ערוך)](https://youtu.be/JtcgP2ht83E) · _unedited_
+- he-full · Arachin 25 · c14 · 2026-12-12 · [מרכז דף יומי -  ערכין דף כה. - ר' אלי סטפנסקי שליט"א (לא ערוך)](https://youtu.be/JtcgP2ht83E) · _unedited_
 
 </details>
 
