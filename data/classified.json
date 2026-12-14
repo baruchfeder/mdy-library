@@ -107180,18 +107180,9 @@
   "date": "2026-12-13T20:24:05Z",
   "min": 70,
   "playlists": [],
-  "flags": [
-   "unedited"
-  ],
-  "kind": "daf",
-  "track": "en-full",
-  "mas": "Arachin",
-  "dafs": [
-   27
-  ],
-  "cycle": 14,
-  "dateDiff": 0,
-  "speaker": "Eli Stefansky"
+  "flags": [],
+  "kind": "hidden",
+  "reason": "not public on YouTube: unlisted"
  },
  "rzwNk0f9Tic": {
   "id": "rzwNk0f9Tic",
@@ -107226,6 +107217,121 @@
   "mas": "Arachin",
   "dafs": [
    26
+  ],
+  "cycle": 14,
+  "dateDiff": 1,
+  "speaker": "Eli Stefansky"
+ },
+ "tVTFpyh9WEA": {
+  "id": "tVTFpyh9WEA",
+  "title": "מרכז דף יומי -  ערכין דף כח. - ר' אלי סטפנסקי שליט\"א (לא ערוך)",
+  "date": "2026-12-14T20:28:08Z",
+  "min": 87,
+  "playlists": [],
+  "flags": [
+   "unedited"
+  ],
+  "kind": "daf",
+  "track": "he-full",
+  "mas": "Arachin",
+  "dafs": [
+   28
+  ],
+  "cycle": 14,
+  "dateDiff": 0,
+  "speaker": "Eli Stefansky"
+ },
+ "FkOpg1OasUM": {
+  "id": "FkOpg1OasUM",
+  "title": "מרכז דף יומי -  ערכין דף כח. - ר' אלי סטפנסקי שליט\"א (לא ערוך)",
+  "date": "2026-12-14T20:27:51Z",
+  "min": 0,
+  "playlists": [],
+  "flags": [
+   "unedited"
+  ],
+  "kind": "daf",
+  "track": "he-full",
+  "mas": "Arachin",
+  "dafs": [
+   28
+  ],
+  "cycle": 14,
+  "dateDiff": 0,
+  "speaker": "Eli Stefansky"
+ },
+ "IEYZOxChb34": {
+  "id": "IEYZOxChb34",
+  "title": "CHAZARAH - Arachin Daf 27 | \"Nothing but the Daf\" with R' Eli Stefansky",
+  "date": "2026-12-14T18:59:24Z",
+  "min": 35,
+  "playlists": [
+   "CHAZARAH - Arachin | \"Nothing but the Daf\" with R' Eli Stefansky"
+  ],
+  "flags": [],
+  "kind": "daf",
+  "track": "en-only",
+  "mas": "Arachin",
+  "dafs": [
+   27
+  ],
+  "cycle": 14,
+  "dateDiff": 1,
+  "speaker": "Eli Stefansky"
+ },
+ "OfDFLjD-ju4": {
+  "id": "OfDFLjD-ju4",
+  "title": "עקביות: רק דקה אחת ביום! ⏱️",
+  "date": "2026-12-14T16:59:11Z",
+  "min": 1,
+  "playlists": [],
+  "flags": [],
+  "kind": "extra",
+  "category": "chizuk"
+ },
+ "aFEun-Hk7GM": {
+  "id": "aFEun-Hk7GM",
+  "title": "Consistency: Just One Minute a Day! ⏱️",
+  "date": "2026-12-14T16:56:15Z",
+  "min": 1,
+  "playlists": [],
+  "flags": [],
+  "kind": "extra",
+  "category": "chizuk"
+ },
+ "KBZuSIVEEd4": {
+  "id": "KBZuSIVEEd4",
+  "title": "חזרה - ערכין דף כז | \"רק הדף\" עם ר' אלי סטפנסקי",
+  "date": "2026-12-14T13:06:49Z",
+  "min": 36,
+  "playlists": [
+   "חזרה מסכת ערכין | \"רק הדף\" עם ר' אלי סטפנסקי"
+  ],
+  "flags": [],
+  "kind": "daf",
+  "track": "he-only",
+  "mas": "Arachin",
+  "dafs": [
+   27
+  ],
+  "cycle": 14,
+  "dateDiff": 1,
+  "speaker": "Eli Stefansky"
+ },
+ "7EBZO2lptXU": {
+  "id": "7EBZO2lptXU",
+  "title": "Daf Yomi Arachin Daf 27 by R' Eli Stefansky",
+  "date": "2026-12-14T12:35:20Z",
+  "min": 65,
+  "playlists": [
+   "Daf Yomi Arachin by R’ Eli Stefansky"
+  ],
+  "flags": [],
+  "kind": "daf",
+  "track": "en-full",
+  "mas": "Arachin",
+  "dafs": [
+   27
   ],
   "cycle": 14,
   "dateDiff": 1,

@@ -1,22 +1,22 @@
 # Classification report
 
-Generated 2026-12-14 06:52 UTC · 5990 videos
+Generated 2026-12-14 21:48 UTC · 5997 videos
 
 | | videos |
 |---|---|
-| Daf shiurim | 5269 |
-| Extras | 699 |
+| Daf shiurim | 5273 |
+| Extras | 701 |
 | Unclassified | 9 |
-| Hidden (unlisted/private on YouTube — not shown) | 13 |
+| Hidden (unlisted/private on YouTube — not shown) | 14 |
 
 ## Per track
 
 | track | videos | cycle 13 (2012-2020) | cycle 14 (2020-) | dafim covered, cycle 14 | dafim covered, any cycle | first | last |
 |---|---|---|---|---|---|---|---|
-| he-full | 1086 | 0 | 1086 | 1086 / 2711 (40.1%) | 1086 / 2711 (40.1%) | 2023-12-17 | 2026-12-14 |
-| he-only | 417 | 0 | 417 | 417 / 2711 (15.4%) | 417 / 2711 (15.4%) | 2025-10-23 | 2026-12-13 |
-| en-full | 3023 | 484 | 2539 | 2536 / 2711 (93.5%) | 2691 / 2711 (99.3%) | 2018-08-17 | 2026-12-13 |
-| en-only | 454 | 0 | 454 | 454 / 2711 (16.7%) | 454 / 2711 (16.7%) | 2025-09-17 | 2026-12-13 |
+| he-full | 1088 | 0 | 1088 | 1087 / 2711 (40.1%) | 1087 / 2711 (40.1%) | 2023-12-17 | 2026-12-14 |
+| he-only | 418 | 0 | 418 | 418 / 2711 (15.4%) | 418 / 2711 (15.4%) | 2025-10-23 | 2026-12-14 |
+| en-full | 3023 | 484 | 2539 | 2536 / 2711 (93.5%) | 2691 / 2711 (99.3%) | 2018-08-17 | 2026-12-14 |
+| en-only | 455 | 0 | 455 | 455 / 2711 (16.8%) | 455 / 2711 (16.8%) | 2025-09-17 | 2026-12-14 |
 | en-8 | 153 | 153 | 0 | 0 / 2711 (0.0%) | 152 / 2711 (5.6%) | 2019-01-23 | 2019-07-03 |
 | he-8 | 136 | 136 | 0 | 0 / 2711 (0.0%) | 136 / 2711 (5.0%) | 2019-01-30 | 2019-07-09 |
 
@@ -56,7 +56,7 @@ Generated 2026-12-14 06:52 UTC · 5990 videos
 | Menachos מנחות | 109 | **109** | **109** | **109** | **109** | · | · |
 | Chullin חולין | 141 | **141** | **141** | **141** | **141** | · | · |
 | Bechoros בכורות | 60 | **60** | **60** | **60** | **60** | · | · |
-| Arachin ערכין | 33 | 26 | 25 | 26 | 25 | · | · |
+| Arachin ערכין | 33 | 27 | 26 | 26 | 26 | · | · |
 | Temurah תמורה | 33 | · | · | · | · | · | · |
 | Kereisos כריתות | 27 | · | · | · | · | · | · |
 | Meilah מעילה | 21 | · | · | · | · | · | · |
@@ -67,18 +67,19 @@ Generated 2026-12-14 06:52 UTC · 5990 videos
 
 ## Missing dafim inside the stretch each track ran in cycle 14
 
-- **he-full** (1093 dafim in range): 7 missing — Bava Metzia 48, Bava Metzia 55, Bava Metzia 56, Bava Metzia 61, Bava Metzia 62, Bava Metzia 67, Bava Metzia 69
-- **he-only** (417 dafim in range): none missing
+- **he-full** (1094 dafim in range): 7 missing — Bava Metzia 48, Bava Metzia 55, Bava Metzia 56, Bava Metzia 61, Bava Metzia 62, Bava Metzia 67, Bava Metzia 69
+- **he-only** (418 dafim in range): none missing
 - **en-full** (2536 dafim in range): none missing
-- **en-only** (454 dafim in range): none missing
+- **en-only** (455 dafim in range): none missing
 
 ## Duplicates (more than one video for the same track + daf, same cycle)
 
 - en-full cycle 14: 2 dafim
 - en-full cycle 13: 10 dafim
 - en-8 cycle 13: 1 dafim
+- he-full cycle 14: 1 dafim
 
-<details><summary>All 13 duplicate groups</summary>
+<details><summary>All 14 duplicate groups</summary>
 
 - **en-full · 14 · Shabbos-129**
   - 2020-07-13 · 46 min · [Daf Yomi Shabbos Daf 129  by R’ Eli Stefansky](https://youtu.be/ZAjHMOw7rjU)
@@ -120,6 +121,9 @@ Generated 2026-12-14 06:52 UTC · 5990 videos
 - **en-full · 13 · Menachos-7**
   - 2018-08-17 · 24 min · [Daf Yomi menachos daf 7 part 1](https://youtu.be/5yDH8dguWBw) · _part_
   - 2018-08-17 · 19 min · [Daf Yomi menachos daf 7 part 2 by R' Eli Stefansky](https://youtu.be/IeL26AjTatU) · _part_
+- **he-full · 14 · Arachin-28**
+  - 2026-12-14 · 0 min · [מרכז דף יומי -  ערכין דף כח. - ר' אלי סטפנסקי שליט"א (לא ערוך)](https://youtu.be/FkOpg1OasUM) · _unedited_
+  - 2026-12-14 · 87 min · [מרכז דף יומי -  ערכין דף כח. - ר' אלי סטפנסקי שליט"א (לא ערוך)](https://youtu.be/tVTFpyh9WEA) · _unedited_
 
 </details>
 
@@ -134,6 +138,7 @@ Generated 2026-12-14 06:52 UTC · 5990 videos
 - amud B: 2
 - amud A: 2
 - date off by N days: 2
+- unedited: 2
 - manual override: 1
 - in Zevachim playlist; title + date say Menachos: 1
 - speaker:av Chait: 1
@@ -141,7 +146,6 @@ Generated 2026-12-14 06:52 UTC · 5990 videos
 - speaker:Menachem Mathe: 1
 - multi-daf: 1
 - amud a: 1
-- unedited: 1
 
 <details><summary>Videos with flags</summary>
 
@@ -224,13 +228,14 @@ Generated 2026-12-14 06:52 UTC · 5990 videos
 - en-full · Menachos 8 · c13 · 2018-08-19 · [Daf Yomi menachos daf 8 part 1](https://youtu.be/V0oRxL2QeeI) · _part_
 - en-full · Menachos 7 · c13 · 2018-08-17 · [Daf Yomi menachos daf 7 part 2 by R' Eli Stefansky](https://youtu.be/IeL26AjTatU) · _part_
 - en-full · Menachos 7 · c13 · 2018-08-17 · [Daf Yomi menachos daf 7 part 1](https://youtu.be/5yDH8dguWBw) · _part_
-- en-full · Arachin 27 · c14 · 2026-12-13 · [Daf Yomi Arachin Daf 27 by R’ Eli Stefansky (unedited)](https://youtu.be/FevuZHQaTyk) · _unedited_
+- he-full · Arachin 28 · c14 · 2026-12-14 · [מרכז דף יומי -  ערכין דף כח. - ר' אלי סטפנסקי שליט"א (לא ערוך)](https://youtu.be/tVTFpyh9WEA) · _unedited_
+- he-full · Arachin 28 · c14 · 2026-12-14 · [מרכז דף יומי -  ערכין דף כח. - ר' אלי סטפנסקי שליט"א (לא ערוך)](https://youtu.be/FkOpg1OasUM) · _unedited_
 
 </details>
 
 ## Extras
 
-- chizuk: 624
+- chizuk: 626
 - siyumim: 51
 - talks: 22
 - 8min: 2
