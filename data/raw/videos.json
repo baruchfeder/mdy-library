@@ -65856,17 +65856,6 @@
   "embeddable": true,
   "defaultAudioLanguage": "iw"
  },
- "tVTFpyh9WEA": {
-  "channelId": "UCKwQa5DB_VR98ac_r-Wyl-g",
-  "title": "מרכז דף יומי -  ערכין דף כח. - ר' אלי סטפנסקי שליט\"א (לא ערוך)",
-  "description": "",
-  "publishedAt": "2026-12-14T20:28:08Z",
-  "duration": "PT1H27M6S",
-  "liveBroadcastContent": "none",
-  "privacyStatus": "unlisted",
-  "embeddable": true,
-  "defaultAudioLanguage": "zxx"
- },
  "FkOpg1OasUM": {
   "channelId": "UCKwQa5DB_VR98ac_r-Wyl-g",
   "title": "Daf Yomi Arachin Daf 28 by R’ Eli Stefansky (unedited)",
@@ -65968,11 +65957,11 @@
  },
  "Mc30Vp2Mqqc": {
   "channelId": "UCKwQa5DB_VR98ac_r-Wyl-g",
-  "title": "מרכז דף יומי -  ערכין דף כט. - ר' אלי סטפנסקי שליט\"א (לא ערוך)",
+  "title": "Daf Yomi Arachin Daf 29 by R’ Eli Stefansky (unedited)",
   "description": "",
   "publishedAt": "2026-12-15T20:48:29Z",
-  "duration": "P0D",
-  "liveBroadcastContent": "upcoming",
+  "duration": "PT1H4M17S",
+  "liveBroadcastContent": "none",
   "privacyStatus": "public",
   "embeddable": true,
   "defaultAudioLanguage": "zxx"
@@ -65998,5 +65987,16 @@
   "privacyStatus": "public",
   "embeddable": true,
   "defaultAudioLanguage": "en"
+ },
+ "wGIg79buVFY": {
+  "channelId": "UCKwQa5DB_VR98ac_r-Wyl-g",
+  "title": "מרכז דף יומי - ערכין דף כט. - ר' אלי סטפנסקי שליט\"א",
+  "description": "השיעור מתקיים\r\nבימים א' עד ה' בשעה 9 בערב\r\nשישי ומוצ\"ש משתנה לפי זמן כניסת ויציאת שבת\r\nבמרכז דף היומי,\r\nרחוב נחל נועם 9, בית שמש\r\n\r\nארה״ב: 605-562-0066\r\nישראל: 055-DAF-YOMI (055-323-9664)\r\nבריטנה: 03-333-661-463\r\nבלגיה: 0480-201-272\r\n\r\nשליחת מייל לר' אלי:\r\nRebeli@mdydaf.com\r\n\r\nלהקדשת שיעור:\r\nhttp://donate.mdydaf.com\r\n\r\nקישור לזום בזמן השיעור:\r\nhttps://Zoom.8MinDaf.com\r\n\r\nקישור לקבוצת וואטסאפ:\r\nhttps://Hebrew.MDYdaf.com\r\n\r\nקישור לקבוצת סטטוסים בעברית:\r\nhttps://HebrewStatus.MDYdaf.com\r\n\r\n00:00 - שירה\r\n02:45 - ערב טוב רבוייתי\r\n10:33 - פרנסים\r\n17:22 - דף כח’ עמוד ב\r\n23:34 - דף כט’ עמוד א\r\n1:01:57 - דף כט’ עמוד ב\r\n1:11:46 - רבוייתי שיהיה לכם ערב טוב ונעים\r\n\r\n#דף_היומי #זה_לא_הדף_זה_היומי #השיעור_של_ר_אלי#MDY #מרכז_דף_היומי",
+  "publishedAt": "2026-12-16T06:05:36Z",
+  "duration": "PT1H11M55S",
+  "liveBroadcastContent": "none",
+  "privacyStatus": "public",
+  "embeddable": true,
+  "defaultAudioLanguage": "iw"
  }
 }
